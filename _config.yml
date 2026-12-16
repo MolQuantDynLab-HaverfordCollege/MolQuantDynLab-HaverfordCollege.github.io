@@ -5,7 +5,7 @@ url: https://molquantdynlab-haverfordcollege.github.io
 # front matter) doesn't set one, e.g. for link previews on Slack, etc.
 image: /img/logos/MQDLab-2.png
 
-exclude: [bibble, README.md, Makefile, screenshot.png]
+exclude: [README.md]
 
 description:
   The Molecular Quantum Dynamics Lab (MolQuantDyn Lab) at Haverford College, Department of Physics and Astronomy focuses on developing and using quantum dynamics methods to study processes relevant to atmospheric chemistry, astrophysics, combustion and catalysis.
