@@ -277,11 +277,10 @@ ul.news {
     font-style: italic;
 }
 
-/* Publications: the small PDF icon is a dark glyph on a transparent
-   background, so give it a chip to stay visible in dark mode. */
-.pubtitle img {
-    background: var(--logo-bg);
-    border-radius: 2px;
+/* Publications: small "opens the publisher's page" icon before each title. */
+.pubtitle .fa-external-link {
+    color: var(--gray);
+    margin-right: 2px;
 }
 
 /* Publications: small TOC/figure thumbnail beside the citation, where available. */
