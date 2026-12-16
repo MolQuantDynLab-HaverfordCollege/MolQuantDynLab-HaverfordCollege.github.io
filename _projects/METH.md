@@ -25,7 +25,7 @@ Much of what our group studies depends on tools that do not yet exist off the sh
 
 ## Representative Work
 
-1. <a href="https://www.sciencedirect.com/science/article/abs/pii/S000926141830962X">Intermolecular rovibrational bound states of H2O-H2 dimer from a MultiConfiguration Time Dependent Hartree approach</a>, Chem. Phys. Lett. (2019).
-2. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0009261416309617">Atom-Triatom Rigid Rotor Inelastic Scattering with the MultiConfiguration Time Dependent Hartree (MCTDH) approach</a>, Chem. Phys. Lett. (2017).
-3. <a href="https://www.tandfonline.com/doi/abs/10.1080/00268976.2015.1096974">Automated Construction of Potential Energy Surfaces</a>, Mol. Phys. (2016).
-4. <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jpca.5b04642">Resonances of HCO computed using an approach based on the Multiconfiguration Time Dependent Hartree Method</a>, JPCA (2015).
+1. <a href="https://doi.org/10.1016/j.cplett.2018.11.035">Intermolecular rovibrational bound states of H2O-H2 dimer from a MultiConfiguration Time Dependent Hartree approach</a>, Chem. Phys. Lett. (2019).
+2. <a href="https://doi.org/10.1016/j.cplett.2016.12.012">Atom-Triatom Rigid Rotor Inelastic Scattering with the MultiConfiguration Time Dependent Hartree (MCTDH) approach</a>, Chem. Phys. Lett. (2017).
+3. <a href="https://doi.org/10.1080/00268976.2015.1096974">Automated Construction of Potential Energy Surfaces</a>, Mol. Phys. (2016).
+4. <a href="https://doi.org/10.1021/acs.jpca.5b04642">Resonances of HCO computed using an approach based on the Multiconfiguration Time Dependent Hartree Method</a>, JPCA (2015).

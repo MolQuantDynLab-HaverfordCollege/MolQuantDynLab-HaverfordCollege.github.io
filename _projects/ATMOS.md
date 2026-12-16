@@ -19,13 +19,13 @@ Our group is interested in the characterization of molecular systems relevant in
 
 ## Representative Work
 
-1. <a href="https://pubs.rsc.org/en/content/articlehtml/2023/cp/d3cp03225f">Rovibrational states calculations of the H2O-HCN heterodimer with the multiconfiguration time dependent Hartree method</a>, PCCP (2023).
-2. <a href="https://pubs.acs.org/doi/full/10.1021/acs.jpca.3c02832">Temperature Dependence of the Electronic Absorption Spectrum of NO2</a>, JPCA (2023).
-3. <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jpca.1c03482">The Low-Lying Electronic States of NO2: Potential Energy and Dipole Surfaces, Bound States, and Electronic Absorption Spectrum</a>, JPCA (2021).
-4. <a href="https://pubs.rsc.org/en/content/articlelanding/2020/CP/C9CP06501F">Rotationally inelastic scattering of O3-Ar: state-to-state rates with the multiconfigurational time dependent Hartree method</a>, PCCP (2020).
-5. <a href="https://pubs.rsc.org/en/content/articlelanding/2019/CP/C9CP01044K">Development of a potential energy surface for the O3-Ar system: rovibrational states of the complex</a>, PCCP (2019).
-6. <a href="https://www.science.org/doi/10.1126/sciadv.aau0582">Dynamical Interference in the Vibronic Bond Breaking Reaction of HCO</a>, Sci. Adv. (2019).
-7. <a href="https://aip.scitation.org/doi/10.1063/1.4954374">A new set of Potential Energy Surfaces for HCO: Influence of Renner-Teller coupling on the bound and resonance vibrational states</a>, JCP (2016).
-8. <a href="https://aip.scitation.org/doi/10.1063/1.4941559">Calculated vibrational states of ozone up to dissociation</a>, JCP (2016).
-9. <a href="https://aip.scitation.org/doi/10.1063/1.4929707">Vibrational energy levels of the simplest Criegee intermediate (CH2OO) from full-dimensional quantum and MCTDH calculation</a>, JCP (2015).
-10. <a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2013JD020033">Ozone photolysis: Strong isotopologue/isotopomer selectivity in the stratosphere</a>, JGRA (2014).
+1. <a href="https://doi.org/10.1039/D3CP03225F">Rovibrational states calculations of the H2O-HCN heterodimer with the multiconfiguration time dependent Hartree method</a>, PCCP (2023).
+2. <a href="https://doi.org/10.1021/acs.jpca.3c02832">Temperature Dependence of the Electronic Absorption Spectrum of NO2</a>, JPCA (2023).
+3. <a href="https://doi.org/10.1021/acs.jpca.1c03482">The Low-Lying Electronic States of NO2: Potential Energy and Dipole Surfaces, Bound States, and Electronic Absorption Spectrum</a>, JPCA (2021).
+4. <a href="https://doi.org/10.1039/C9CP06501F">Rotationally inelastic scattering of O3-Ar: state-to-state rates with the multiconfigurational time dependent Hartree method</a>, PCCP (2020).
+5. <a href="https://doi.org/10.1039/C9CP01044K">Development of a potential energy surface for the O3-Ar system: rovibrational states of the complex</a>, PCCP (2019).
+6. <a href="https://doi.org/10.1126/sciadv.aau0582">Dynamical Interference in the Vibronic Bond Breaking Reaction of HCO</a>, Sci. Adv. (2019).
+7. <a href="https://doi.org/10.1063/1.4954374">A new set of Potential Energy Surfaces for HCO: Influence of Renner-Teller coupling on the bound and resonance vibrational states</a>, JCP (2016).
+8. <a href="https://doi.org/10.1063/1.4941559">Calculated vibrational states of ozone up to dissociation</a>, JCP (2016).
+9. <a href="https://doi.org/10.1063/1.4929707">Vibrational energy levels of the simplest Criegee intermediate (CH2OO) from full-dimensional quantum and MCTDH calculation</a>, JCP (2015).
+10. <a href="https://doi.org/10.1002/2013JD020033">Ozone photolysis: Strong isotopologue/isotopomer selectivity in the stratosphere</a>, JGRA (2014).
