@@ -4,7 +4,7 @@ notitle: false
 order: 1
 
 description: |
-  We work of developing methods and strategies for approapriate PES representation and quantum dynamical simulations.
+  We work on developing methods and strategies for appropriate PES representation and quantum dynamical simulations.
 
 people:
   - steve-ndengue
