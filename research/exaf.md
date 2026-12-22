@@ -17,7 +17,7 @@ permalink: /research/exaf.html
 
 <p><a href="{{ site.base }}/research.html">&larr; Back to Research</a> &middot; part of our <a href="{{ site.base }}/research.html#molecule-surface-dynamics">Molecule-Surface Dynamics</a> work</p>
 
-<img style="padding-top:5pt;" src="/img/logos/UM6P-EPFL.png" height="80pt">
+<img style="padding-top:5pt;" src="/img/logos/UM6P-EPFL.png" height="80pt" alt="Logos of Mohammed VI Polytechnic University (UM6P) and EPFL">
 
 ## About
 
